@@ -1,0 +1,8 @@
+{
+  "appId": "com.OurYouth.app",
+  "appName": "TestGame",
+  "webDir": "www",
+  "android": {
+    "minWebViewVersion": 55
+  }
+}
